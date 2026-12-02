@@ -5,6 +5,7 @@
 \<p align="center">   \<a href="[https://wildlife-spotter-i6zdjr2pgrdpy3ju5appu9f.streamlit.app/](https://wildlife-spotter-i6zdjr2pgrdpy3ju5appu9f.streamlit.app/)">     \<img src="[https://img.shields.io/badge/Live%20Dashboard-Open%20Application-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Live%20Dashboard-Open%20Application-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Live Dashboard"/>   \</a>   \<img src="[https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>   \<img src="[https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C?style=for-the-badge\&logo=pytorch\&logoColor=white)" alt="PyTorch"/>   \<img src="[https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Streamlit"/> \</p>
 
 
+
 **Author:** Halima Mahdi Mohammed
 **Institution:** USIU-Africa
 **Programme:** BSc Data Science and Analytics
